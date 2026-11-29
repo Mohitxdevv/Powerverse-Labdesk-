@@ -1,2 +1,41 @@
-# Powerverse-Labdesk-
-This is my repository for fallen that by hackclub and here in this my project details of Powerverse labdesk.
+# POWERVERSE LABDESK
+
+An AI-powered interactive workstation inspired by futuristic human-computer interaction.
+
+## About the Project
+
+Powerverse Labdesk aims to combine AI assistance, voice interaction, hand gesture recognition, 3D object scanning and interactive displays into one workstation.
+
+## Main Features
+
+- AI-powered virtual assistant
+- Voice interaction
+- Hand gesture control
+- Dual-display workstation
+- 3D object scanning
+- Interactive virtual objects
+
+## Project Documentation
+
+- Software Architecture
+- System Architecture
+- Physical Hardware Layout
+- CAD Design
+- Hardware Wiring Diagram
+- Bill of Materials (BOM)
+
+## Project Status
+
+Currently in the design and development stage.
+
+## Demo
+
+Concept demonstration video created using Higgsfield.
+
+## Goal
+
+To develop a functional interactive workstation prototype and document its design and development for Hack Club Fallen.
+
+---
+
+Created by Mohitxdevv
