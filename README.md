@@ -1,6 +1,6 @@
 # POWERVERSE LABDESK
 
-An AI-powered interactive workstation inspired by futuristic human-computer interaction.
+An AI-powered interactive workstation inspired by futuristic human-computer interaction & Tonny Stark workbench.
 
 ## About the Project
 
