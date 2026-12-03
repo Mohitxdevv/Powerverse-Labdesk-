@@ -36,6 +36,10 @@ Concept demonstration video created using Higgsfield.
 
 To develop a functional interactive workstation prototype and document its design and development for Hack Club Fallen.
 
+##CAD link
+
+https://flatma.com/en/create/designer?v=7qU8AX7qZK3UpqQG
+
 ---
 
 Created by Mohitxdevv
