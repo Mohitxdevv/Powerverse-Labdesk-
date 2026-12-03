@@ -40,6 +40,12 @@ To develop a functional interactive workstation prototype and document its desig
 
 https://flatma.com/en/create/designer?v=7qU8AX7qZK3UpqQG
 
+
+
+step link
+
+https://github.com/Mohitxdevv/Powerverse-Labdesk-/blob/main/CAD/project.stp
+
 ---
 
 Created by Mohitxdevv
